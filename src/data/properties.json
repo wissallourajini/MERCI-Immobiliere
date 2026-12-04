@@ -1,0 +1,25 @@
+[
+  {
+    "reference": "DEMO-001",
+    "slug": "etage-de-villa-s3-meuble",
+    "title": "Étage de villa S+3 meublé",
+    "description": "Location annuelle.\nÉtage de villa S+3 meublé.\n\nPour visiter ou obtenir le dossier complet : téléphone et WhatsApp 25 706 557.",
+    "usage": "location",
+    "propertyType": "villa",
+    "rooms": 3,
+    "isFurnished": true,
+    "city": "Sousse",
+    "latitude": 35.8256,
+    "longitude": 10.6084,
+    "amenities": ["Meublé"],
+    "images": [
+      { "src": "/assets/props/villa-1.webp", "w": 590, "h": 443, "alt": "Salon meublé avec trois banquettes en bois et coussins rayés" },
+      { "src": "/assets/props/villa-2.webp", "w": 590, "h": 443, "alt": "Séjour lumineux au plafond mouluré" },
+      { "src": "/assets/props/villa-3.webp", "w": 590, "h": 443, "alt": "Coin repas et salon, sol en marbre clair" },
+      { "src": "/assets/props/villa-4.webp", "w": 590, "h": 443, "alt": "Salle de bains aux carreaux bleus traditionnels" },
+      { "src": "/assets/props/villa-5.webp", "w": 590, "h": 443, "alt": "WC carrelé de losanges vert pâle" }
+    ],
+    "publishedAt": "2026-11-26",
+    "source": "Publication Facebook MERCI immobilier du 26/11/2026"
+  }
+]

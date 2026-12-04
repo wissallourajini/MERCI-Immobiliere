@@ -1,0 +1,40 @@
+{
+  "name": "merci-immobilier",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3011",
+    "build": "next build",
+    "start": "npx serve out -l 3011",
+    "lint": "eslint",
+    "assets": "node scripts/assets.mjs",
+    "film": "node scripts/make-hero-film.mjs",
+    "qa": "node scripts/qa.mjs"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "gsap": "^3.15.1",
+    "leaflet": "^1.9.4",
+    "lenis": "^1.3.30",
+    "lucide-react": "^1.86.0",
+    "motion": "^14.14.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "playwright": "^1.65.2",
+    "sharp": "^0.35.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
